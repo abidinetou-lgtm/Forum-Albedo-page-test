@@ -68,6 +68,7 @@ changeimagee.addEventListener("click", function() {
     if (currentProfileIndex >= profiles.length || currentProfileIndex < 0) {
         currentProfileIndex = 0;
     }
+    
 
    profilchange.textContent = profiles[currentProfileIndex].name;
     textchangee.textContent = profiles[currentProfileIndex].description;
