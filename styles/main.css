@@ -1,0 +1,336 @@
+
+body {
+    cursor: alias;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("../images/moon_over_mondstadt_by_sevenics_dend7ok-fullview.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/*NAVBAR*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #483b19;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    color: #f8f8f8;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar ul li a:hover {
+    color: #14a96d;
+}
+
+/*HERO*/
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.hero-text {
+    max-width: 1000px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #14a96d;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #f8f8f8;
+    background-color: #ad7920;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: #f9b509 4px 4px 0px;
+    text-align: center;
+}
+
+.hero-image img {
+    border-radius: 300px;
+    width: 300px;
+    height: 300px;
+    box-shadow: #241e11 4px 4px 0px;
+}
+
+/*SKILLS */
+.skills h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #9d8e59;
+}
+
+.bg {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 20px;
+    color: #483b19;
+}
+
+.badge {
+    border: 2px solid #483b19;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    background-color: #e7c160;
+    box-shadow: #483b19 4px 4px 0px;
+    transition: background-color 0.3s ease;
+}
+
+.badge:hover {
+    cursor: pointer;
+    background-color: rgb(202, 116, 4);
+}
+
+.badge.selected {
+    background-color: #14a96d;
+    color: #f8f8f8;
+}
+
+#selectedSkilltext {
+    text-align: center;
+    font-size: 18px;
+    color: #faf8f4;
+    margin-top: 20px;
+    background-image: url("../images/genshin-impact-5-6.jpg");
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: #483b19 4px 4px 0px;
+    display: block;
+    cursor: pointer;
+}
+
+/* INFO */
+.info {
+    display: flex;
+    background-image: url("../images/paymon.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: #f8f8f8;
+    box-shadow: #61d298 4px 4px 0px;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.bb {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+    color: rgb(216, 235, 235);
+}
+
+.bh {
+    border: 2px solid #483b19;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    background-color: #e7c160;
+    box-shadow: #483b19 4px 4px 0px;
+    transition: background-color 0.3s ease;
+}
+
+.bh:hover {
+    cursor: pointer;
+    background-color: rgb(202, 116, 4);
+}
+
+/*PROJECTS*/
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-image: url("../images/paymon.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: #e6e3dc;
+    box-shadow: #483b19 4px 4px 0px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.project-card {
+    border: 2px solid #483b19;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #caaf69;
+    box-shadow: #483b19 4px 4px 0px;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card img {
+    width: 23%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.project-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #483b19;
+}
+
+.project-card p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #d7d6d6;
+}
+
+/* CONTACT */
+.contacte {
+    background-color: #eff6f3;
+    box-shadow: #483b19 4px 4px 0px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.contacte h2 {
+    text-align: center;
+    font-size: 36px;
+    color: #ad7920;
+}
+
+.contacte p {
+    text-align: center;
+    font-size: 18px;
+    color: #483b19;
+}
+
+.contacte label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #483b19;
+}
+
+.contacte input,
+.contacte textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #483b19;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contacte button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #f8f8f8;
+    background-color: #14a96d;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: #14a96d 4px 4px 0px;
+}
+
+.contacte button:hover {
+    background-color: #14a96d;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: #caaf69;
+    box-shadow: #483b19 4px 4px 0px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 36px;
+    color: #483b19;
+    margin-bottom: 30px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.testimonial-card {
+    background-color: #f8f8f8;
+    border: 2px solid #483b19;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: #483b19 4px 4px 0px;
+}
+
+.testimonial-card h3 {
+    color: #14a96d;
+    margin-bottom: 10px;
+}
+
+.testimonial-card p {
+    color: #483b19;
+    font-style: italic;
+}
+
+/*BOUTON CHANGER IMAGE*/
+.chaingeimage {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #f8f8f8;
+    background-color: #14a96d;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: #14a96d 4px 4px 0px;
+}
+
+/* DARK MODE */
+body.dark {
+    filter: brightness(0.6);
+}
+
+body.dark .navbar,
+body.dark .badge,
+body.dark .bh,
+body.dark .contacte {
+    filter: brightness(1.4);
+}
+
+@media (max-width: 768px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}

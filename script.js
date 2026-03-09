@@ -1,38 +1,6 @@
 console.log("Hello, World!");
 
-// This is for the counter and message 
-const button = document.getElementById("view-stats");
-const message = document.getElementById("message");
-const countElement = document.getElementById("count");
 
-// This is for the additional content
-const additionalContent = document.getElementById("additional-content");
-const additionalButton = document.getElementById("view-additional-stats");
-
-// This is for changing the image
-const changeImageButton = document.getElementById("changeimage");
-const ep = document.getElementById("ep");
-const nvlImage = document.getElementById("nvlimage");
-const textChange = document.getElementById("textchange");
-
-let count = 0;
-
-function addNumbers(num1, num2) {
-    count = count + num1 + num2;
-    countElement.textContent = count;
-}
-
- // Action to change the image
-
-changeImageButton.addEventListener("click", function() {
-    
-    ep.textContent = "Albedo - The Alchemist"; 
-    nvlImage.innerHTML = `
-    <img src="images/paymon.jpg" alt="Albedo new image" width="500" height="400" style="border-radius: 10px;">
-    `;
-    textChange.textContent = "Albedo, also known as the 'Kreideprinz,' is a character in Genshin Impact. He is an alchemist and the Chief Alchemist of the Knights of Favonius. Albedo is a Geo character who wields a sword and has a calm and composed demeanor. He is known for his intelligence and curiosity, often delving into the mysteries of the world around him.";
-
-});
 // Skill section actions 
 const skillButtons = document.querySelectorAll(".badge");
 const selectedSkillText = document.getElementById("selectedSkilltext");
@@ -41,7 +9,7 @@ const profiles = [
     {
         name: "Aldeos",
         description: "Abiogenesis: Solar Isotoma",
-        image: "images/geinshin-impact-5-6.jpg"
+        image: "images/jhb.jpg"
     },
     {
         name: "Mavuika",
@@ -68,7 +36,7 @@ changeimagee.addEventListener("click", function() {
     if (currentProfileIndex >= profiles.length || currentProfileIndex < 0) {
         currentProfileIndex = 0;
     }
-    
+  
 
    profilchange.textContent = profiles[currentProfileIndex].name;
     textchangee.textContent = profiles[currentProfileIndex].description;
@@ -78,6 +46,10 @@ changeimagee.addEventListener("click", function() {
 });
 
 //change profile
+
+let skillCount = 0;
+const skillCounter = document.getElementById("skill-counter");
+
 
 skillButtons.forEach(function(badgeBlaBla) {
    badgeBlaBla.addEventListener("click", function() {
@@ -92,22 +64,76 @@ skillButtons.forEach(function(badgeBlaBla) {
     } else {
         badgeBlaBla.classList.add("selected");
         selectedSkillText.textContent = "selected skill: " + badgeBlaBla.textContent.trim();
+        skillCount = skillCount + 1;
+        skillCounter.textContent = "Nombre de skills cliqués : " + skillCount;
     }
-});
-});
-// contact section actions
-  const buttoncontact = document.getElementById("send-eamail");
-  const contactMessage = document.getElementById("message");
-  const contactemail = document.getElementById("email");
+   }); 
+}); 
 
- buttoncontact.addEventListener("click", function() {
+// CONTACT + VALIDATION
+const buttoncontact = document.getElementById("send-email");
+const contactMessage = document.getElementById("message");
+const contactemail = document.getElementById("email");
+
+buttoncontact.addEventListener("click", function() {
     const emailValue = contactemail.value;
     const messageValue = contactMessage.value;
-    console.log(emailValue);
-    console.log(messageValue);
+    const subjectValue = document.getElementById("subject").value;
 
-    const myEmail = "jimelabidinetoure@gmail.com  ";
-    const mailLink = "mailto:" + myEmail + "?subject=Contact%20from%20Albedo%20Website&body=" + encodeURIComponent("Email: " + emailValue + "\n\nMessage: " + messageValue);
-    window.location.href = mailLink;
-}); 
+    document.getElementById("error-subject").textContent = "";
+    document.getElementById("error-message").textContent = "";
+
+    let valide = true;
+
+    if (subjectValue === "") {
+        document.getElementById("error-subject").textContent = "Sujet obligatoire";
+        valide = false;
+    }
+
+    if (messageValue === "") {
+        document.getElementById("error-message").textContent = "Message obligatoire";
+        valide = false;
+    }
+
+    if (valide) {
+        const myEmail = "jimelabidinetoure@gmail.com";
+        const mailLink = "mailto:" + myEmail + "?subject=" + encodeURIComponent(subjectValue) + "&body=" + encodeURIComponent("Email: " + emailValue + "\n\nMessage: " + messageValue);
+        window.location.href = mailLink;
+    }
+});
+
+// DARK MODE
+const darkBtn = document.getElementById("dark-mode-btn");
+
+darkBtn.addEventListener("click", function() {
+    document.body.classList.toggle("dark");
+    if (document.body.classList.contains("dark")) {
+        darkBtn.textContent = "Light Mode";
+    } else {
+        darkBtn.textContent = "Dark Mode";
+    }
+});
+
+const prevBtn = document.getElementById("prev-profile");
+const nextBtn = document.getElementById("next-profile");
+
+nextBtn.addEventListener("click", function() {
+    currentProfileIndex = currentProfileIndex + 1;
+    if (currentProfileIndex >= profiles.length) {
+        currentProfileIndex = 0;
+    }
+    profilchange.textContent = profiles[currentProfileIndex].name;
+    textchangee.textContent = profiles[currentProfileIndex].description;
+    nvlimagee.src = profiles[currentProfileIndex].image;
+});
+
+prevBtn.addEventListener("click", function() {
+    currentProfileIndex = currentProfileIndex - 1;
+    if (currentProfileIndex < 0) {
+        currentProfileIndex = profiles.length - 1;
+    }
+    profilchange.textContent = profiles[currentProfileIndex].name;
+    textchangee.textContent = profiles[currentProfileIndex].description;
+    nvlimagee.src = profiles[currentProfileIndex].image;
+});
 
