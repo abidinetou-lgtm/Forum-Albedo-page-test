@@ -28,13 +28,13 @@ const darkBtn = document.getElementById("dark-mode-btn");
 const profiles = [
     {
         name: "Albedo-power",
-        description: "Abiogenesis: Solar Isotoma",
+        description: "Albedo est le Grand Alchimiste de Mondstadt. Sa technique signature, l'Abiogenesis: Solar Isotoma, lui permet de créer une fleur alchimique qui fait apparaître un papillon de lumière géo à chaque attaque ennemie, infligeant des dégâts constants sans même être sur le terrain.",
         image: "images/zz.gif"
     },
     {
         name: "Mavuika",
         description: "Mavuika est la Seigneure des Flammes de Natlan, chef suprême des tribus et incarnation du dieu du feu Phlogiston. Guerrière redoutable maniant une moto de feu spectrale, elle sacrifie son propre Pneuma pour protéger son peuple face à l'invasion des Sinistres.",
-        image: "images/blabla.jpg"
+        image: "images/mmv.jpg"
     },
     {
         name: "Paimon",

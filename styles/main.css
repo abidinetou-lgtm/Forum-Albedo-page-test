@@ -127,7 +127,7 @@ body {
 /* INFO */
 .info {
     display: flex;
-    background-image: url("../images/paymon.jpg");
+    background-image: url("../images/jhb.jpg");
     background-attachment: fixed;
     background-size: cover;
     background-position: center;
@@ -167,7 +167,7 @@ body {
     flex-wrap: wrap;
     gap: 20px;
     padding: 20px;
-    background-image: url("../images/paymon.jpg");
+    background-image: url("../images/jhb.jpg");
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-position: center;
